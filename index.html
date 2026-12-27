@@ -4,1967 +4,719 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Mori & Associates - Accounting, Income Tax, GST, Insurance and Financial Services in Rajkot.">
-<title>Mori & Associates | Always With You</title>
-
+<title>Mori & Associates | Tax & Financial Consultancy</title>
+<meta name="description" content="Mori & Associates, Rajkot. Professional accounting, GST, income tax, insurance and loan assistance.">
+<meta name="theme-color" content="#09182e">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-
-/* =====================================
-   MORI & ASSOCIATES - COMPLETE CSS
-===================================== */
-
-:root {
-    --navy: #07182d;
-    --blue: #07558d;
-    --teal: #08a6b2;
-    --gold: #d5aa27;
-    --ink: #172536;
-    --muted: #647386;
-    --soft: #f4f7fa;
-    --line: #e4eaf0;
-    --white: #ffffff;
-    --shadow: 0 18px 50px rgba(4,22,42,.13);
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--navy:#09182e;
+--navy2:#102846;
+--gold:#d5ad60;
+--gold2:#f2d38e;
+--bg:#f4f7fb;
+--card:#fff;
+--text:#14243a;
+--muted:#607086;
+--line:#e0e7ef;
+--shadow:0 15px 40px rgba(9,24,46,.09);
+}
+body.dark{
+--bg:#0b1525;
+--card:#15243a;
+--text:#edf3fc;
+--muted:#b5c3d5;
+--line:#304158;
+--shadow:0 15px 40px rgba(0,0,0,.2);
+}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{
+font-family:'DM Sans',Arial,sans-serif;
+background:var(--bg);color:var(--text);
+line-height:1.6;transition:background .3s,color .3s
+}
+h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif;line-height:1.2}
+a{text-decoration:none;color:inherit}
+button,input,select,textarea{font:inherit}
+button,a{ -webkit-tap-highlight-color:transparent}
+button{cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.container{width:min(1200px,92%);margin:auto}
+.topbar{background:#061124;color:#e5edf8;font-size:13px}
+.top-inner{display:flex;justify-content:space-between;align-items:center;padding:9px 0;gap:15px}
+.top-inner a:hover{color:var(--gold2)}
+.top-links{display:flex;gap:20px;flex-wrap:wrap}
+header{
+position:sticky;top:0;z-index:100;
+background:var(--card);border-bottom:1px solid var(--line);
+box-shadow:0 4px 20px rgba(0,0,0,.04)
+}
+.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{
+width:55px;height:55px;border-radius:15px;
+display:grid;place-items:center;
+background:linear-gradient(135deg,#0b1c35,#233e60);
+border:2px solid var(--gold);
+color:var(--gold2);font-family:Georgia,serif;
+font-weight:bold;font-size:23px;letter-spacing:-3px;
+box-shadow:0 5px 15px #09182e25
+}
+.brand-name{font-family:Manrope,sans-serif;font-weight:800;font-size:19px;line-height:1.2}
+.brand-tag{font-size:10px;letter-spacing:2.5px;color:var(--muted);font-weight:700}
+nav{display:flex;align-items:center;gap:23px}
+nav>a:not(.btn){font-size:14px;font-weight:700;transition:.2s}
+nav>a:hover{color:var(--gold)}
+.nav-actions{display:flex;align-items:center;gap:9px}
+.icon-btn{
+border:1px solid var(--line);background:var(--card);
+color:var(--text);border-radius:12px;width:42px;height:42px;
+display:grid;place-items:center;font-size:19px
+}
+.menu-btn{display:none}
+.btn{
+display:inline-flex;align-items:center;justify-content:center;
+gap:9px;padding:13px 22px;border-radius:10px;
+font-weight:700;font-size:15px;border:1px solid transparent;
+transition:transform .2s,box-shadow .2s;
+}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 20px #0002}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#13213a}
+.btn-outline{border:1px solid #ffffff80;color:#fff;background:#ffffff0c}
+.btn-navy{background:var(--navy);color:white}
+.hero{
+position:relative;overflow:hidden;color:white;
+background:
+linear-gradient(90deg,rgba(5,17,36,.98) 0%,rgba(9,24,46,.94) 43%,rgba(9,24,46,.65) 100%),
+url('https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=2000&q=85') center/cover;
+}
+.hero:before{
+content:"";position:absolute;inset:0;pointer-events:none;
+background:radial-gradient(circle at 80% 20%,#d5ad6020,transparent 35%)
+}
+.hero-grid{
+position:relative;display:grid;grid-template-columns:1.2fr .8fr;
+align-items:center;gap:55px;padding:95px 0 85px
+}
+.eyebrow{
+display:inline-flex;align-items:center;gap:8px;
+color:var(--gold2);font-size:12px;font-weight:700;
+letter-spacing:2px;text-transform:uppercase
+}
+.eyebrow:before{content:"";width:25px;height:2px;background:var(--gold)}
+.hero h1{font-size:clamp(42px,5.5vw,76px);letter-spacing:-3px;margin:20px 0}
+.hero h1 span{color:var(--gold2)}
+.hero p{font-size:18px;color:#d4dfed;max-width:650px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero-panel{
+background:linear-gradient(145deg,#ffffff19,#ffffff08);
+border:1px solid #ffffff30;border-radius:24px;padding:30px;
+backdrop-filter:blur(14px);box-shadow:0 20px 60px #0003
+}
+.panel-logo{
+width:75px;height:75px;border:1px solid var(--gold);
+border-radius:20px;display:grid;place-items:center;
+font: bold 32px Georgia,serif;color:var(--gold2);margin-bottom:20px
+}
+.hero-panel h2{font-size:26px;margin-bottom:8px}
+.panel-item{
+display:flex;gap:13px;align-items:center;
+padding:15px 0;border-top:1px solid #ffffff24;
+}
+.panel-item:first-of-type{margin-top:20px}
+.tick{
+display:grid;place-items:center;width:29px;height:29px;
+border-radius:50%;background:#d5ad6020;color:var(--gold2);flex-shrink:0
+}
+.trust-strip{background:var(--card);border-bottom:1px solid var(--line)}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);padding:22px 0;gap:12px}
+.trust-item{text-align:center;border-right:1px solid var(--line);font-weight:700;font-size:14px}
+.trust-item:last-child{border:0}
+.trust-item span{display:block;font-size:23px;color:#b78c3e}
+section{padding:76px 0}
+.section-head{text-align:center;max-width:740px;margin:0 auto 38px}
+.kicker{color:#a57b32;text-transform:uppercase;font-size:12px;letter-spacing:2.5px;font-weight:800}
+.section-head h2,.about h2,.contact h2{font-size:clamp(30px,4vw,46px);letter-spacing:-1.5px;margin:9px 0 13px}
+.section-head p,.about p,.contact p{color:var(--muted)}
+.services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.service-card{
+background:var(--card);border:1px solid var(--line);
+border-radius:18px;padding:24px;box-shadow:var(--shadow);
+display:flex;flex-direction:column;align-items:flex-start;
+transition:transform .25s,border-color .25s;
+position:relative;overflow:hidden
+}
+.service-card:hover{transform:translateY(-6px);border-color:var(--gold)}
+.service-icon{
+width:54px;height:54px;display:grid;place-items:center;
+border-radius:15px;background:#d5ad6022;color:#a47a2c;
+font-size:23px;font-weight:800;margin-bottom:20px
+}
+.service-card h3{font-size:20px;margin-bottom:10px}
+.service-card p{font-size:14px;color:var(--muted);flex:1}
+.service-link{
+background:none;border:0;color:#aa8034;font-weight:700;
+margin-top:18px;padding:0;text-align:left
+}
+.about{background:var(--card)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.about-visual{
+border-radius:22px;min-height:340px;position:relative;overflow:hidden;
+background:linear-gradient(0deg,#09182ee8,#09182e30),
+url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1100&q=85') center/cover;
+display:flex;align-items:flex-end;padding:30px;color:white
+}
+.about-visual h3{font-size:29px;color:var(--gold2)}
+.about-copy p{margin-bottom:16px}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.feature{border:1px solid var(--line);border-radius:12px;padding:13px;font-weight:700;font-size:14px}
+.feature b{color:#b88d42}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{padding:25px;background:var(--card);border:1px solid var(--line);border-radius:18px}
+.step-num{font-size:30px;font-weight:800;color:#b78c3e}
+.step h3{margin:10px 0}
+.step p{color:var(--muted);font-size:15px}
+.faq{background:var(--card)}
+.faq-list{max-width:850px;margin:auto}
+details{border:1px solid var(--line);border-radius:13px;margin:12px 0;padding:16px 20px;background:var(--bg)}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:15px}
+summary:after{content:"+";color:#a57b32;font-size:22px;line-height:1}
+details[open] summary:after{content:"−"}
+details p{color:var(--muted);margin-top:10px}
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px}
+.contact-info,.form-card{
+background:var(--card);border:1px solid var(--line);
+border-radius:20px;padding:28px;box-shadow:var(--shadow)
+}
+.contact-info h3,.form-card h3{font-size:24px;margin-bottom:16px}
+.info-line{padding:14px 0;border-bottom:1px solid var(--line)}
+.info-line:last-child{border:0}
+.info-line strong{display:block;color:#a57b32;font-size:13px;text-transform:uppercase;letter-spacing:1px}
+.info-line a{overflow-wrap:anywhere}
+label{display:block;font-weight:700;font-size:14px;margin:12px 0 5px}
+input,select,textarea{
+width:100%;padding:12px 14px;border:1px solid var(--line);
+border-radius:9px;background:var(--bg);color:var(--text);outline:none
+}
+input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+textarea{resize:vertical;min-height:95px}
+.form-card .btn{width:100%;margin-top:18px}
+.small{font-size:12px;color:var(--muted);margin-top:10px}
+.map-link{margin-top:15px}
+footer{background:var(--navy);color:#d3deeb;padding:45px 0 20px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:25px}
+footer h3{color:var(--gold2);margin-bottom:10px}
+footer a{display:block;margin:5px 0}
+footer a:hover{color:var(--gold2)}
+.copyright{border-top:1px solid #ffffff22;margin-top:25px;padding-top:17px;font-size:13px;text-align:center}
+.float-wa{
+position:fixed;right:22px;bottom:22px;z-index:90;
+background:#168c4c;color:white;border-radius:50%;
+width:58px;height:58px;display:grid;place-items:center;
+box-shadow:0 6px 20px #0003
+}
+.float-wa svg{width:29px;height:29px;fill:currentColor}
+.back-top{
+position:fixed;right:29px;bottom:92px;z-index:89;
+width:42px;height:42px;border:1px solid var(--line);
+border-radius:50%;background:var(--card);color:var(--text);
+display:none
+}
+dialog{
+border:1px solid var(--line);border-radius:20px;
+padding:26px;background:var(--card);color:var(--text);
+width:min(440px,92%);margin:auto;box-shadow:var(--shadow)
+}
+dialog::backdrop{background:#0009}
+.dialog-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.reveal{opacity:1;transform:translateY(0)}
+.reveal.animate{animation:rise .6s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:1050px){
+nav{gap:12px}
+.services-grid{grid-template-columns:repeat(3,1fr)}
+.brand-name{font-size:16px}
+}
+@media(max-width:850px){
+.menu-btn{display:grid}
+nav{
+display:none;position:absolute;top:82px;left:0;right:0;
+background:var(--card);padding:18px 4%;border-bottom:1px solid var(--line);
+flex-direction:column;align-items:stretch;gap:5px
+}
+nav.open{display:flex}
+nav>a{padding:10px}
+.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:25px}
+.hero-grid{padding:60px 0}
+.hero-panel{max-width:600px}
+.services-grid{grid-template-columns:repeat(2,1fr)}
+.trust-grid{grid-template-columns:repeat(2,1fr)}
+.trust-item:nth-child(2){border:0}
+.top-inner{justify-content:center}
+.top-links{justify-content:center;gap:10px}
+.top-location{display:none}
+}
+@media(max-width:520px){
+section{padding:48px 0}
+.nav{height:70px}
+nav{top:70px}
+.logo{width:43px;height:43px;font-size:19px}
+.brand-name{font-size:14px}
+.brand-tag{font-size:8px;letter-spacing:1.5px}
+.icon-btn{width:36px;height:36px}
+.hero h1{font-size:42px;letter-spacing:-2px}
+.hero p{font-size:16px}
+.hero-panel{padding:20px}
+.services-grid,.steps,.features,.footer-grid{grid-template-columns:1fr}
+.service-card,.form-card,.contact-info{padding:20px}
+.hero-actions .btn{width:100%}
+.topbar{font-size:11px}
+.trust-item{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){
+*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 90px;
-}
-
-body {
-    font-family: "DM Sans", sans-serif;
-    color: var(--ink);
-    background: white;
-    line-height: 1.6;
-}
-
-a {
-    text-decoration: none;
-    color: inherit;
-}
-
-.container {
-    width: min(1180px, calc(100% - 44px));
-    margin: auto;
-}
-
-/* TOP BAR */
-
-.topbar {
-    background: #061426;
-    color: #e8edf4;
-    font-size: 13px;
-}
-
-.topbar-inner {
-    min-height: 42px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
-}
-
-.top-contact {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 24px;
-}
-
-.top-contact a:hover {
-    color: var(--gold);
-}
-
-.top-label {
-    color: #aab7c6;
-}
-
-/* NAVIGATION */
-
-.main-nav {
-    position: sticky;
-    top: 0;
-    z-index: 50;
-    background: rgba(255,255,255,.97);
-    backdrop-filter: blur(12px);
-    box-shadow: 0 5px 24px rgba(5,25,48,.07);
-}
-
-.nav-inner {
-    min-height: 88px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-}
-
-.brand {
-    display: flex;
-    align-items: center;
-    gap: 13px;
-    flex-shrink: 0;
-}
-
-.brand-mark {
-    width: 56px;
-    height: 56px;
-    display: grid;
-    place-items: center;
-    border-radius: 13px;
-    color: white;
-    background: linear-gradient(145deg,#07182d,#17466e);
-    border: 2px solid var(--gold);
-    font: 800 24px Georgia,serif;
-    box-shadow: 0 8px 20px rgba(7,24,45,.15);
-}
-
-.brand-name {
-    color: var(--navy);
-    font: 800 19px Georgia,serif;
-    line-height: 1.15;
-    white-space: nowrap;
-}
-
-.brand-tag {
-    display: block;
-    color: var(--teal);
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 2.2px;
-    margin-top: 5px;
-}
-
-.nav-links {
-    display: flex;
-    align-items: center;
-    gap: clamp(14px,2vw,28px);
-}
-
-.nav-links a {
-    font-size: 13px;
-    font-weight: 800;
-    color: #15283e;
-    text-transform: uppercase;
-    position: relative;
-    padding: 10px 0;
-}
-
-.nav-links a::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: 2px;
-    height: 2px;
-    width: 0;
-    background: var(--gold);
-    transition: .25s;
-}
-
-.nav-links a:hover::after,
-.nav-links a.active::after {
-    width: 100%;
-}
-
-.nav-links a.active {
-    color: #a77c08;
-}
-
-.nav-cta,
-.btn {
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    border: 0;
-    cursor: pointer;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: .3px;
-    transition: .25s;
-}
-
-.nav-cta {
-    background: var(--navy);
-    color: white;
-    padding: 15px 22px;
-    border-radius: 9px;
-    font-size: 12px;
-    white-space: nowrap;
-}
-
-.nav-cta:hover,
-.btn-dark:hover {
-    background: var(--blue);
-    transform: translateY(-2px);
-}
-
-.menu-toggle {
-    display: none;
-    border: 0;
-    background: var(--navy);
-    color: white;
-    border-radius: 8px;
-    padding: 10px 13px;
-    font-size: 22px;
-    cursor: pointer;
-}
-
-/* HERO SECTION */
-
-.hero {
-    position: relative;
-    overflow: hidden;
-    color: white;
-    background:
-    radial-gradient(circle at 86% 25%,rgba(21,74,112,.58),transparent 32%),
-    linear-gradient(115deg,#06172b 0%,#0b2340 58%,#123554 100%);
-}
-
-.hero::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    opacity: .16;
-    background: repeating-linear-gradient(
-        45deg,
-        transparent 0 28px,
-        #8aa2b7 29px 30px
-    );
-    pointer-events: none;
-}
-
-.hero-inner {
-    min-height: 620px;
-    display: grid;
-    grid-template-columns: 1.15fr .85fr;
-    align-items: center;
-    gap: 55px;
-    position: relative;
-    z-index: 1;
-    padding-top: 56px;
-    padding-bottom: 56px;
-}
-
-.eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    border: 1px solid rgba(213,170,39,.45);
-    background: rgba(213,170,39,.08);
-    color: #f0c94e;
-    padding: 10px 16px;
-    border-radius: 40px;
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 1.3px;
-    text-transform: uppercase;
-}
-
-.hero h1 {
-    font: 800 clamp(48px,6vw,82px)/1.02 "Playfair Display",Georgia,serif;
-    letter-spacing: -2px;
-    margin: 28px 0 22px;
-    max-width: 720px;
-}
-
-.hero h1 span {
-    color: #e9c64f;
-    display: block;
-}
-
-.hero-subtitle {
-    font-size: clamp(18px,2vw,23px);
-    font-weight: 600;
-    color: #f3f6fa;
-    margin-bottom: 26px;
-}
-
-.gold-line {
-    width: 82px;
-    height: 4px;
-    background: var(--gold);
-    margin: 28px 0;
-}
-
-.hero-copy {
-    color: #c5d1df;
-    font-size: 16px;
-    max-width: 620px;
-}
-
-.hero-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 14px;
-    margin-top: 34px;
-}
-
-.btn {
-    padding: 16px 23px;
-    border-radius: 9px;
-    font-size: 12px;
-}
-
-.btn-gold {
-    color: #101d2d;
-    background: var(--gold);
-}
-
-.btn-gold:hover {
-    background: #efc94c;
-    transform: translateY(-3px);
-    box-shadow: 0 10px 24px rgba(213,170,39,.22);
-}
-
-.btn-outline {
-    color: white;
-    border: 1px solid rgba(255,255,255,.4);
-    background: transparent;
-}
-
-.btn-outline:hover {
-    background: white;
-    color: var(--navy);
-}
-
-/* HERO LOGO DESIGN */
-
-.hero-visual {
-    min-height: 440px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    position: relative;
-}
-
-.hero-card {
-    width: min(390px,100%);
-    min-height: 420px;
-    border-radius: 190px 190px 22px 22px;
-    border: 1px solid rgba(231,194,74,.6);
-    background: linear-gradient(155deg,rgba(255,255,255,.13),rgba(255,255,255,.035));
-    box-shadow: 0 25px 65px rgba(0,0,0,.25);
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 50px 30px 35px;
-    position: relative;
-    overflow: hidden;
-}
-
-.hero-card::before {
-    content: "";
-    position: absolute;
-    width: 280px;
-    height: 280px;
-    border: 1px solid rgba(255,255,255,.13);
-    border-radius: 50%;
-    top: 50px;
-}
-
-.monogram {
-    width: 150px;
-    height: 150px;
-    border: 3px solid var(--gold);
-    border-radius: 50%;
-    display: grid;
-    place-items: center;
-    color: #f2d46a;
-    font: 800 65px Georgia,serif;
-    box-shadow: 0 0 0 12px rgba(213,170,39,.08),
-    inset 0 0 30px rgba(213,170,39,.12);
-    position: relative;
-}
-
-.hero-card strong {
-    font: 700 25px "Playfair Display",serif;
-    margin-top: 30px;
-    position: relative;
-}
-
-.hero-card small {
-    color: #d4deea;
-    letter-spacing: 3px;
-    font-size: 11px;
-    margin-top: 6px;
-    position: relative;
-}
-
-.floating-note {
-    position: absolute;
-    bottom: 15px;
-    left: -18px;
-    background: white;
-    color: var(--navy);
-    border-left: 5px solid var(--gold);
-    border-radius: 10px;
-    padding: 15px 19px;
-    box-shadow: var(--shadow);
-    font-size: 12px;
-    font-weight: 800;
-}
-
-.floating-note span {
-    display: block;
-    color: var(--muted);
-    font-weight: 500;
-    margin-top: 3px;
-}
-
-/* TRUST STRIP */
-
-.trust-strip {
-    background: white;
-    position: relative;
-    z-index: 2;
-    margin-top: -1px;
-}
-
-.trust-grid {
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    border-bottom: 1px solid var(--line);
-}
-
-.trust-item {
-    padding: 24px 18px;
-    text-align: center;
-    border-right: 1px solid var(--line);
-}
-
-.trust-item:last-child {
-    border: 0;
-}
-
-.trust-item strong {
-    display: block;
-    color: var(--navy);
-    font: 700 19px "Playfair Display",serif;
-}
-
-.trust-item span {
-    color: var(--muted);
-    font-size: 12px;
-}
-
-/* COMMON SECTION */
-
-section {
-    padding: 92px 0;
-}
-
-.section-head {
-    max-width: 700px;
-    margin: 0 auto 48px;
-    text-align: center;
-}
-
-.section-kicker {
-    color: #a77c08;
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
-
-.section-head h2 {
-    color: var(--navy);
-    font: 800 clamp(32px,4vw,48px)/1.15 "Playfair Display",Georgia,serif;
-    margin: 12px 0 15px;
-}
-
-.section-head p {
-    color: var(--muted);
-}
-
-/* ABOUT SECTION */
-
-.about-grid {
-    display: grid;
-    grid-template-columns: .9fr 1.1fr;
-    gap: 65px;
-    align-items: center;
-}
-
-.about-art {
-    min-height: 370px;
-    border-radius: 18px;
-    background: linear-gradient(145deg,#06203a,#0c5470);
-    display: grid;
-    place-items: center;
-    position: relative;
-    overflow: hidden;
-    box-shadow: var(--shadow);
-}
-
-.about-art::before,
-.about-art::after {
-    content: "";
-    position: absolute;
-    border: 1px solid rgba(255,255,255,.15);
-    border-radius: 50%;
-    width: 340px;
-    height: 340px;
-}
-
-.about-art::after {
-    width: 260px;
-    height: 260px;
-}
-
-.about-logo {
-    position: relative;
-    z-index: 1;
-    color: #f2d46a;
-    text-align: center;
-}
-
-.about-logo b {
-    display: block;
-    font: 800 72px Georgia,serif;
-}
-
-.about-logo span {
-    color: white;
-    font-size: 12px;
-    letter-spacing: 4px;
-}
-
-.about-content h2 {
-    font: 800 40px/1.15 "Playfair Display",serif;
-    color: var(--navy);
-    margin: 12px 0 18px;
-}
-
-.about-content p {
-    color: var(--muted);
-    margin-bottom: 16px;
-}
-
-.check-list {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px 18px;
-    margin: 25px 0 30px;
-}
-
-.check-list li {
-    list-style: none;
-    color: #24384d;
-    font-weight: 700;
-    font-size: 14px;
-}
-
-.check-list li::before {
-    content: "✓";
-    display: inline-grid;
-    place-items: center;
-    width: 22px;
-    height: 22px;
-    border-radius: 50%;
-    background: #e4f6f6;
-    color: #078b97;
-    margin-right: 9px;
-    font-weight: 900;
-}
-
-.btn-dark {
-    background: var(--navy);
-    color: white;
-    padding: 15px 24px;
-    border-radius: 8px;
-    font-size: 12px;
-}
-
-/* SERVICES */
-
-.services-section {
-    background: var(--soft);
-}
-
-.service-grid {
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 22px;
-}
-
-.service-card {
-    background: white;
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    padding: 30px 26px;
-    box-shadow: 0 8px 24px rgba(7,24,45,.045);
-    transition: .25s;
-}
-
-.service-card:hover {
-    transform: translateY(-7px);
-    box-shadow: var(--shadow);
-    border-color: rgba(8,166,178,.35);
-}
-
-.service-icon {
-    width: 54px;
-    height: 54px;
-    display: grid;
-    place-items: center;
-    border-radius: 13px;
-    background: #e8f7f7;
-    color: #078d99;
-    font-size: 25px;
-    margin-bottom: 20px;
-}
-
-.service-card h3 {
-    color: var(--navy);
-    font: 700 21px "Playfair Display",serif;
-    margin-bottom: 9px;
-}
-
-.service-card p {
-    color: var(--muted);
-    font-size: 14px;
-}
-
-/* WHY CHOOSE US */
-
-.why-section {
-    background: linear-gradient(110deg,#07182d,#103a5b);
-    color: white;
-}
-
-.why-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 55px;
-    align-items: center;
-}
-
-.why-section .section-kicker {
-    color: #edc64b;
-}
-
-.why-section h2 {
-    color: white;
-    font: 800 clamp(32px,4vw,46px)/1.15 "Playfair Display",serif;
-    margin: 12px 0 18px;
-}
-
-.why-section p {
-    color: #c6d3df;
-}
-
-.why-points {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
-    margin-top: 28px;
-}
-
-.why-point {
-    padding: 18px;
-    border: 1px solid rgba(255,255,255,.15);
-    border-radius: 10px;
-    background: rgba(255,255,255,.05);
-}
-
-.why-point b {
-    display: block;
-    color: #f0cc56;
-    margin-bottom: 5px;
-}
-
-.why-point span {
-    color: #d0dbe5;
-    font-size: 13px;
-}
-
-/* CONTACT SECTION */
-
-.contact-section {
-    background: white;
-}
-
-.contact-grid {
-    display: grid;
-    grid-template-columns: .85fr 1.15fr;
-    gap: 45px;
-}
-
-.contact-info {
-    background: var(--navy);
-    color: white;
-    border-radius: 16px;
-    padding: 38px;
-}
-
-.contact-info h3 {
-    font: 700 28px "Playfair Display",serif;
-    margin-bottom: 12px;
-}
-
-.contact-info p {
-    color: #c2cfdd;
-    font-size: 14px;
-    margin-bottom: 28px;
-}
-
-.contact-row {
-    display: flex;
-    gap: 14px;
-    margin: 22px 0;
-    align-items: flex-start;
-}
-
-.contact-icon {
-    width: 40px;
-    height: 40px;
-    flex-shrink: 0;
-    display: grid;
-    place-items: center;
-    border-radius: 10px;
-    background: rgba(213,170,39,.16);
-    color: #f1ca4e;
-}
-
-.contact-row small {
-    display: block;
-    color: #9eafc1;
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-
-.contact-row a,
-.contact-row strong {
-    font-size: 14px;
-    overflow-wrap: anywhere;
-}
-
-.contact-form {
-    padding: 12px 0;
-}
-
-.contact-form h3 {
-    color: var(--navy);
-    font: 700 29px "Playfair Display",serif;
-    margin-bottom: 8px;
-}
-
-.contact-form p {
-    color: var(--muted);
-    font-size: 14px;
-    margin-bottom: 25px;
-}
-
-.form-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 16px;
-}
-
-.field {
-    display: flex;
-    flex-direction: column;
-    gap: 7px;
-    margin-bottom: 16px;
-}
-
-.field.full {
-    grid-column: 1/-1;
-}
-
-.field label {
-    color: #33465a;
-    font-size: 12px;
-    font-weight: 800;
-}
-
-.field input,
-.field select,
-.field textarea {
-    width: 100%;
-    border: 1px solid #dce4eb;
-    border-radius: 8px;
-    padding: 13px 14px;
-    font: 14px "DM Sans",sans-serif;
-    outline: none;
-    background: #fbfcfd;
-}
-
-.field input:focus,
-.field select:focus,
-.field textarea:focus {
-    border-color: var(--teal);
-    box-shadow: 0 0 0 3px rgba(8,166,178,.1);
-}
-
-.field textarea {
-    min-height: 120px;
-    resize: vertical;
-}
-
-/* FOOTER */
-
-footer {
-    background: #041222;
-    color: #c3ced9;
-    padding: 28px 0;
-}
-
-.footer-inner {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 18px;
-    flex-wrap: wrap;
-    font-size: 12px;
-}
-
-.footer-brand {
-    color: white;
-    font: 700 18px Georgia,serif;
-}
-
-.footer-links {
-    display: flex;
-    gap: 18px;
-    flex-wrap: wrap;
-}
-
-.footer-links a:hover {
-    color: #f0c94e;
-}
-
-/* WHATSAPP FLOATING BUTTON */
-
-.whatsapp {
-    position: fixed;
-    right: 25px;
-    bottom: 25px;
-    z-index: 70;
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    display: grid;
-    place-items: center;
-    background: #20c968;
-    color: white;
-    font-size: 29px;
-    box-shadow: 0 10px 28px rgba(32,201,104,.35);
-    transition: .2s;
-}
-
-.whatsapp:hover {
-    transform: scale(1.08);
-}
-
-/* TABLET RESPONSIVE */
-
-@media (max-width:1020px) {
-    .nav-links {
-        gap: 13px;
-    }
-
-    .nav-links a {
-        font-size: 11px;
-    }
-
-    .nav-cta {
-        padding: 13px 15px;
-        font-size: 10px;
-    }
-
-    .hero-inner {
-        gap: 25px;
-    }
-
-    .hero h1 {
-        font-size: 65px;
-    }
-}
-
-/* MOBILE RESPONSIVE */
-
-@media (max-width:820px) {
-    .nav-inner {
-        min-height: 76px;
-    }
-
-    .menu-toggle {
-        display: block;
-    }
-
-    .nav-cta {
-        display: none;
-    }
-
-    .nav-links {
-        display: none;
-        position: absolute;
-        top: 76px;
-        left: 0;
-        right: 0;
-        background: white;
-        padding: 18px 25px 25px;
-        box-shadow: 0 15px 20px rgba(0,0,0,.1);
-        flex-direction: column;
-        align-items: stretch;
-        gap: 4px;
-    }
-
-    .nav-links.open {
-        display: flex;
-    }
-
-    .nav-links a {
-        font-size: 13px;
-        padding: 10px 0;
-    }
-
-    .hero-inner {
-        grid-template-columns: 1fr;
-        text-align: center;
-        padding-top: 65px;
-    }
-
-    .hero-copy {
-        margin: auto;
-    }
-
-    .hero-actions {
-        justify-content: center;
-    }
-
-    .gold-line {
-        margin: 25px auto;
-    }
-
-    .hero-visual {
-        min-height: 380px;
-    }
-
-    .hero-card {
-        min-height: 350px;
-        width: 320px;
-    }
-
-    .floating-note {
-        left: 0;
-    }
-
-    .about-grid,
-    .why-grid,
-    .contact-grid {
-        grid-template-columns: 1fr;
-        gap: 35px;
-    }
-
-    .about-art {
-        min-height: 300px;
-    }
-
-    .service-grid {
-        grid-template-columns: repeat(2,1fr);
-    }
-}
-
-/* SMALL MOBILE */
-
-@media (max-width:560px) {
-    .container {
-        width: min(100% - 30px,1180px);
-    }
-
-    .topbar-inner {
-        justify-content: center;
-        padding: 9px 0;
-    }
-
-    .top-contact {
-        justify-content: center;
-        gap: 7px 15px;
-        font-size: 11px;
-    }
-
-    .top-label {
-        display: none;
-    }
-
-    .brand-mark {
-        width: 47px;
-        height: 47px;
-        font-size: 20px;
-    }
-
-    .brand-name {
-        font-size: 15px;
-    }
-
-    .brand-tag {
-        font-size: 8px;
-        letter-spacing: 1.5px;
-    }
-
-    .hero h1 {
-        font-size: 48px;
-        letter-spacing: -1px;
-    }
-
-    .hero-subtitle {
-        font-size: 17px;
-    }
-
-    .hero-copy {
-        font-size: 14px;
-    }
-
-    .hero-card {
-        width: 285px;
-        min-height: 325px;
-    }
-
-    .monogram {
-        width: 120px;
-        height: 120px;
-        font-size: 52px;
-    }
-
-    .hero-card strong {
-        font-size: 21px;
-    }
-
-    section {
-        padding: 68px 0;
-    }
-
-    .trust-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .trust-item {
-        border-right: 0;
-        border-bottom: 1px solid var(--line);
-        padding: 17px;
-    }
-
-    .service-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .check-list,
-    .why-points,
-    .form-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .field.full {
-        grid-column: auto;
-    }
-
-    .contact-info {
-        padding: 28px 23px;
-    }
-
-    .footer-inner {
-        justify-content: center;
-        text-align: center;
-    }
-
-    .whatsapp {
-        width: 54px;
-        height: 54px;
-        right: 17px;
-        bottom: 17px;
-    }
-}
-
 </style>
 </head>
 
 <body>
 
-<!-- =====================================
-     TOP CONTACT BAR
-===================================== -->
-
 <div class="topbar">
-    <div class="container topbar-inner">
-
-        <div class="top-contact">
-
-            <a href="tel:+919824493611">
-                ☎ &nbsp;+91 98244 93611
-            </a>
-
-            <a href="tel:+919081193611">
-                ▣ &nbsp;+91 90811 93611
-            </a>
-
-            <a href="mailto:sagarmori64@gmail.com">
-                ✉ &nbsp;sagarmori64@gmail.com
-            </a>
-
-        </div>
-
-        <span class="top-label">
-            MORI & ASSOCIATES · ALWAYS WITH YOU
-        </span>
-
-    </div>
+<div class="container top-inner">
+<span class="top-location">📍 Rajkot, Gujarat</span>
+<div class="top-links">
+<a href="tel:+919824493611">☎ +91 98244 93611</a>
+<a href="tel:+919081193611">☎ +91 90811 93611</a>
+<a href="mailto:sagarmori64@gmail.com">✉ Email Us</a>
+</div>
+</div>
 </div>
 
-<!-- =====================================
-     NAVIGATION
-===================================== -->
+<header>
+<div class="container nav">
+<a href="#home" class="brand">
+<div class="logo">MA</div>
+<div>
+<div class="brand-name">MORI & ASSOCIATES</div>
+<div class="brand-tag">ALWAYS WITH YOU</div>
+</div>
+</a>
 
-<header class="main-nav">
+<nav id="navigation">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#process">How It Works</a>
+<a href="#faq">FAQ</a>
+<a href="#contact" class="btn btn-gold">Book Consultation</a>
+</nav>
 
-    <div class="container nav-inner">
-
-        <a class="brand" href="#home">
-
-            <span class="brand-mark">MA</span>
-
-            <span>
-                <span class="brand-name">
-                    MORI & ASSOCIATES
-                </span>
-
-                <span class="brand-tag">
-                    ALWAYS WITH YOU
-                </span>
-            </span>
-
-        </a>
-
-        <button
-            class="menu-toggle"
-            id="menuToggle"
-            aria-label="Open navigation"
-            aria-expanded="false">
-            ☰
-        </button>
-
-        <nav class="nav-links" id="navMenu">
-
-            <a class="active" href="#home">Home</a>
-            <a href="#about">About Us</a>
-            <a href="#services">Services</a>
-            <a href="#why-us">Why Us</a>
-            <a href="#contact">Contact</a>
-
-        </nav>
-
-        <a class="nav-cta" href="#contact">
-            Book Consultation →
-        </a>
-
-    </div>
-
+<div class="nav-actions">
+<button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">☾</button>
+<button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+</div>
+</div>
 </header>
-
-<!-- =====================================
-     HERO SECTION
-===================================== -->
 
 <main>
 
 <section class="hero" id="home">
-
-    <div class="container hero-inner">
-
-        <div>
-
-            <div class="eyebrow">
-                ✦ Trusted Financial & Tax Consultants
-            </div>
-
-            <h1>
-                Your Finance,
-                <span>Our Expertise.</span>
-            </h1>
-
-            <p class="hero-subtitle">
-                Reliable Accounting, Taxation & Financial Services.
-            </p>
-
-            <div class="gold-line"></div>
-
-            <p class="hero-copy">
-                Mori & Associates is always with you.
-                Get professional support for Accounting,
-                Income Tax Returns, GST Returns, Insurance,
-                Loans and TDS & TCS Returns.
-            </p>
-
-            <div class="hero-actions">
-
-                <a class="btn btn-gold" href="#services">
-                    Explore Services →
-                </a>
-
-                <a class="btn btn-outline" href="#contact">
-                    Contact Our Team
-                </a>
-
-            </div>
-
-        </div>
-
-        <div class="hero-visual">
-
-            <div class="hero-card">
-
-                <div class="monogram">
-                    MA
-                </div>
-
-                <strong>
-                    MORI & ASSOCIATES
-                </strong>
-
-                <small>
-                    ALWAYS WITH YOU
-                </small>
-
-            </div>
-
-            <div class="floating-note">
-
-                Your trusted financial partner
-
-                <span>
-                    Support for individuals & businesses
-                </span>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- =====================================
-     TRUST SECTION
-===================================== -->
-
-<div class="trust-strip">
-
-    <div class="container trust-grid">
-
-        <div class="trust-item">
-
-            <strong>Accounting & Taxation</strong>
-
-            <span>
-                Professional financial assistance
-            </span>
-
-        </div>
-
-        <div class="trust-item">
-
-            <strong>Loans & Insurance</strong>
-
-            <span>
-                Support for your financial needs
-            </span>
-
-        </div>
-
-        <div class="trust-item">
-
-            <strong>Always With You</strong>
-
-            <span>
-                Client-focused service and guidance
-            </span>
-
-        </div>
-
-    </div>
-
+<div class="container hero-grid">
+<div>
+<div class="eyebrow">Financial & Tax Consultancy</div>
+<h1>Your Finance,<br><span>Our Expertise.</span></h1>
+<p>Professional accounting, income tax, GST, insurance and loan assistance for individuals and businesses. Mori & Associates — Always With You.</p>
+<div class="hero-actions">
+<a class="btn btn-gold" href="#services">Explore Services →</a>
+<a class="btn btn-outline" href="#contact">Book Consultation</a>
+</div>
 </div>
 
-<!-- =====================================
-     ABOUT SECTION
-===================================== -->
-
-<section id="about">
-
-    <div class="container about-grid">
-
-        <div class="about-art">
-
-            <div class="about-logo">
-
-                <b>MA</b>
-
-                <span>
-                    MORI & ASSOCIATES
-                </span>
-
-            </div>
-
-        </div>
-
-        <div class="about-content">
-
-            <span class="section-kicker">
-                About Mori & Associates
-            </span>
-
-            <h2>
-                Building Trust Through Financial Guidance
-            </h2>
-
-            <p>
-                At Mori & Associates, we aim to make financial
-                and tax-related work simpler for individuals,
-                professionals and businesses. From routine
-                accounting to tax returns and loan assistance,
-                we are here to help.
-            </p>
-
-            <p>
-                Our promise is simple: dependable support,
-                clear communication and service you can count on.
-            </p>
-
-            <ul class="check-list">
-
-                <li>Accounting Services</li>
-                <li>Income Tax Return</li>
-                <li>GST Return</li>
-                <li>Insurance Assistance</li>
-                <li>Home Loan</li>
-                <li>Business Loan</li>
-
-            </ul>
-
-            <a class="btn btn-dark" href="#contact">
-                Get In Touch →
-            </a>
-
-        </div>
-
-    </div>
-
+<div class="hero-panel">
+<div class="panel-logo">MA</div>
+<h2>Mori & Associates</h2>
+<p style="font-size:15px">Your financial support partner</p>
+<div class="panel-item"><span class="tick">✓</span> Accounting & Taxation</div>
+<div class="panel-item"><span class="tick">✓</span> GST & TDS Compliance</div>
+<div class="panel-item"><span class="tick">✓</span> Loan Documentation</div>
+<div class="panel-item"><span class="tick">✓</span> Personalised Guidance</div>
+</div>
+</div>
 </section>
 
-<!-- =====================================
-     SERVICES SECTION
-===================================== -->
+<div class="trust-strip">
+<div class="container trust-grid">
+<div class="trust-item"><span>◇</span>Professional Support</div>
+<div class="trust-item"><span>✓</span> Tax Compliance</div>
+<div class="trust-item"><span>▤</span> Documentation</div>
+<div class="trust-item"><span>◎</span> Client Focused</div>
+</div>
+</div>
 
-<section class="services-section" id="services">
+<section id="services">
+<div class="container">
+<div class="section-head">
+<div class="kicker">What We Do</div>
+<h2>Our Professional Services</h2>
+<p>Explore our financial, taxation and documentation services. Select a service to send an enquiry.</p>
+</div>
 
-    <div class="container">
-
-        <div class="section-head">
-
-            <span class="section-kicker">
-                What We Do
-            </span>
-
-            <h2>
-                Our Professional Services
-            </h2>
-
-            <p>
-                Financial, taxation and documentation support
-                to help you manage your personal and business requirements.
-            </p>
-
-        </div>
-
-        <div class="service-grid">
-
-            <article class="service-card">
-
-                <div class="service-icon">▤</div>
-
-                <h3>Accounting</h3>
-
-                <p>
-                    Organised accounting support to help you
-                    maintain clear and reliable financial records.
-                </p>
-
-            </article>
-
-            <article class="service-card">
-
-                <div class="service-icon">₹</div>
-
-                <h3>Income Tax Return</h3>
-
-                <p>
-                    Assistance with income tax return preparation
-                    and filing for eligible individuals and businesses.
-                </p>
-
-            </article>
-
-            <article class="service-card">
-
-                <div class="service-icon">GST</div>
-
-                <h3>GST Return</h3>
-
-                <p>
-                    Support with GST return preparation,
-                    filing and related compliance requirements.
-                </p>
-
-            </article>
-
-            <article class="service-card">
-
-                <div class="service-icon">♡</div>
-
-                <h3>Insurance</h3>
-
-                <p>
-                    Guidance and assistance for insurance-related
-                    requirements and options.
-                </p>
-
-            </article>
-
-            <article class="service-card">
-
-                <div class="service-icon">⌂</div>
-
-                <h3>Home Loan</h3>
-
-                <p>
-                    Assistance with home-loan requirements
-                    and the related documentation process.
-                </p>
-
-            </article>
-
-            <article class="service-card">
-
-                <div class="service-icon">▣</div>
-
-                <h3>Mortgage / Business Loan</h3>
-
-                <p>
-                    Support for mortgage and business-loan
-                    enquiries, documentation and application steps.
-                </p>
-
-            </article>
-
-            <article class="service-card">
-
-                <div class="service-icon">T</div>
-
-                <h3>TDS & TCS Returns</h3>
-
-                <p>
-                    Assistance with TDS and TCS return
-                    preparation and filing requirements.
-                </p>
-
-            </article>
-
-        </div>
-
-    </div>
-
+<div class="services-grid" id="serviceGrid"></div>
+</div>
 </section>
 
-<!-- =====================================
-     WHY CHOOSE US
-===================================== -->
-
-<section class="why-section" id="why-us">
-
-    <div class="container why-grid">
-
-        <div>
-
-            <span class="section-kicker">
-                Why Choose Us
-            </span>
-
-            <h2>
-                Financial Support That Puts You First
-            </h2>
-
-            <p>
-                We understand that financial matters need attention,
-                clarity and timely support. Mori & Associates is
-                committed to guiding you through your accounting,
-                tax and financial service needs.
-            </p>
-
-            <div class="why-points">
-
-                <div class="why-point">
-
-                    <b>Personal Attention</b>
-
-                    <span>
-                        Support shaped around your requirements.
-                    </span>
-
-                </div>
-
-                <div class="why-point">
-
-                    <b>Clear Guidance</b>
-
-                    <span>
-                        Understand the process and next steps.
-                    </span>
-
-                </div>
-
-                <div class="why-point">
-
-                    <b>Wide Services</b>
-
-                    <span>
-                        Multiple financial services in one place.
-                    </span>
-
-                </div>
-
-                <div class="why-point">
-
-                    <b>Client Focus</b>
-
-                    <span>
-                        A dependable approach to every enquiry.
-                    </span>
-
-                </div>
-
-            </div>
-
-        </div>
-
-        <div class="about-art"
-             style="min-height:330px;background:linear-gradient(145deg,#0b3554,#087e8c)">
-
-            <div class="about-logo">
-
-                <b>MA</b>
-
-                <span>
-                    ALWAYS WITH YOU
-                </span>
-
-            </div>
-
-        </div>
-
-    </div>
-
+<section class="about" id="about">
+<div class="container about-grid">
+<div class="about-visual">
+<div>
+<h3>Always With You</h3>
+<p style="color:white">Financial guidance for individuals & businesses.</p>
+</div>
+</div>
+<div class="about-copy">
+<div class="kicker">About Mori & Associates</div>
+<h2>Building Trust Through Financial Guidance</h2>
+<p>We help individuals, professionals and businesses manage their accounting, taxation and financial documentation requirements.</p>
+<p>Our approach focuses on clear communication, personal attention and dependable service.</p>
+<div class="features">
+<div class="feature"><b>✓</b> Personal Attention</div>
+<div class="feature"><b>✓</b> Clear Guidance</div>
+<div class="feature"><b>✓</b> Multiple Services</div>
+<div class="feature"><b>✓</b> Client Focus</div>
+</div>
+</div>
+</div>
 </section>
 
-<!-- =====================================
-     CONTACT SECTION
-===================================== -->
-
-<section class="contact-section" id="contact">
-
-    <div class="container">
-
-        <div class="section-head">
-
-            <span class="section-kicker">
-                Contact Us
-            </span>
-
-            <h2>
-                Let's Discuss Your Requirements
-            </h2>
-
-            <p>
-                Reach out to Mori & Associates for accounting,
-                taxation, loan or insurance-related enquiries.
-            </p>
-
-        </div>
-
-        <div class="contact-grid">
-
-            <!-- CONTACT DETAILS -->
-
-            <div class="contact-info">
-
-                <h3>Get In Touch</h3>
-
-                <p>
-                    We would be happy to hear from you.
-                    Contact us using the details below or send an enquiry.
-                </p>
-
-                <div class="contact-row">
-
-                    <span class="contact-icon">☎</span>
-
-                    <div>
-
-                        <small>Call / WhatsApp</small>
-
-                        <a href="tel:+919824493611">
-                            +91 98244 93611
-                        </a>
-
-                        <br>
-
-                        <a href="tel:+919081193611">
-                            +91 90811 93611
-                        </a>
-
-                    </div>
-
-                </div>
-
-                <div class="contact-row">
-
-                    <span class="contact-icon">✉</span>
-
-                    <div>
-
-                        <small>Email</small>
-
-                        <a href="mailto:sagarmori64@gmail.com">
-                            sagarmori64@gmail.com
-                        </a>
-
-                    </div>
-
-                </div>
-
-                <div class="contact-row">
-
-                    <span class="contact-icon">⌖</span>
-
-                    <div>
-
-                        <small>Office Address</small>
-
-                        <strong>
-                            Rajdeep Complex, 1st Floor,
-                            <br>
-                            Near Pani Na Ghoda, Pedak Road,
-                            <br>
-                            Rajkot - 360 003, Gujarat.
-                        </strong>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- ENQUIRY FORM -->
-
-            <form class="contact-form" id="contactForm">
-
-                <h3>Send An Enquiry</h3>
-
-                <p>
-                    Fill in your details and we will help you with your query.
-                </p>
-
-                <div class="form-grid">
-
-                    <div class="field">
-
-                        <label for="name">
-                            Your Name
-                        </label>
-
-                        <input
-                            id="name"
-                            name="name"
-                            placeholder="Enter your name"
-                            required>
-
-                    </div>
-
-                    <div class="field">
-
-                        <label for="phone">
-                            Mobile Number
-                        </label>
-
-                        <input
-                            id="phone"
-                            name="phone"
-                            type="tel"
-                            placeholder="Enter mobile number"
-                            required>
-
-                    </div>
-
-                    <div class="field full">
-
-                        <label for="service">
-                            Select Service
-                        </label>
-
-                        <select id="service" name="service" required>
-
-                            <option value="">
-                                Choose a service
-                            </option>
-
-                            <option>Accounting</option>
-                            <option>Income Tax Return</option>
-                            <option>GST Return</option>
-                            <option>Insurance</option>
-                            <option>Home Loan</option>
-                            <option>Mortgage / Business Loan</option>
-                            <option>TDS & TCS Returns</option>
-                            <option>Other Enquiry</option>
-
-                        </select>
-
-                    </div>
-
-                    <div class="field full">
-
-                        <label for="message">
-                            Your Message
-                        </label>
-
-                        <textarea
-                            id="message"
-                            name="message"
-                            placeholder="Tell us how we can help">
-                        </textarea>
-
-                    </div>
-
-                </div>
-
-                <button class="btn btn-dark" type="submit">
-                    Send Enquiry on WhatsApp →
-                </button>
-
-            </form>
-
-        </div>
-
-    </div>
-
+<section id="process">
+<div class="container">
+<div class="section-head">
+<div class="kicker">Simple Process</div>
+<h2>How It Works</h2>
+</div>
+<div class="steps">
+<div class="step">
+<div class="step-num">01</div>
+<h3>Choose a Service</h3>
+<p>Select the financial or taxation service you require.</p>
+</div>
+<div class="step">
+<div class="step-num">02</div>
+<h3>Send Enquiry</h3>
+<p>Share your basic requirements through WhatsApp or contact us directly.</p>
+</div>
+<div class="step">
+<div class="step-num">03</div>
+<h3>Get Guidance</h3>
+<p>Our team will discuss the process and required documents with you.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="faq" id="faq">
+<div class="container">
+<div class="section-head">
+<div class="kicker">Common Questions</div>
+<h2>Frequently Asked Questions</h2>
+</div>
+<div class="faq-list">
+<details>
+<summary>Do you provide Income Tax Return services?</summary>
+<p>Yes, we assist with ITR preparation and filing requirements for eligible individuals and businesses.</p>
+</details>
+<details>
+<summary>Do you assist with GST returns?</summary>
+<p>Yes, we provide GST return preparation and related compliance assistance.</p>
+</details>
+<details>
+<summary>Can I enquire about a home or business loan?</summary>
+<p>Yes. We assist with loan documentation and application guidance. Approval depends on the lender's eligibility and assessment.</p>
+</details>
+<details>
+<summary>How can I book a consultation?</summary>
+<p>Use the enquiry form below or call us directly to discuss your requirements.</p>
+</details>
+<details>
+<summary>Where is your office located?</summary>
+<p>Rajdeep Complex, 1st Floor, Near Pani Na Ghoda, Pedak Road, Rajkot - 360003, Gujarat.</p>
+</details>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="container">
+<div class="section-head">
+<div class="kicker">Contact Us</div>
+<h2>Let's Discuss Your Requirements</h2>
+<p>Send your enquiry directly to our team through WhatsApp.</p>
+</div>
+
+<div class="contact-grid">
+<div class="contact-info">
+<h3>Get In Touch</h3>
+<div class="info-line">
+<strong>Call / WhatsApp</strong>
+<a href="tel:+919824493611">+91 98244 93611</a><br>
+<a href="tel:+919081193611">+91 90811 93611</a>
+</div>
+<div class="info-line">
+<strong>Email</strong>
+<a href="mailto:sagarmori64@gmail.com">sagarmori64@gmail.com</a>
+</div>
+<div class="info-line">
+<strong>Office Address</strong>
+Rajdeep Complex, 1st Floor,<br>
+Near Pani Na Ghoda, Pedak Road,<br>
+Rajkot - 360003, Gujarat.
+</div>
+<a class="btn btn-navy map-link" target="_blank" rel="noopener"
+href="https://www.google.com/maps/search/?api=1&query=Rajdeep+Complex+Pedak+Road+Rajkot">
+📍 Open Google Maps
+</a>
+</div>
+
+<div class="form-card">
+<h3>Send An Enquiry</h3>
+<form id="enquiryForm">
+<label for="clientName">Your Name *</label>
+<input id="clientName" required maxlength="100" placeholder="Enter your full name" autocomplete="name">
+
+<label for="mobile">Mobile Number *</label>
+<input id="mobile" type="tel" required pattern="[6-9][0-9]{9}" maxlength="10" placeholder="Enter 10-digit mobile number" autocomplete="tel">
+
+<label for="serviceSelect">Select Service *</label>
+<select id="serviceSelect" required>
+<option value="">Choose a service</option>
+</select>
+
+<label for="message">Your Requirements</label>
+<textarea id="message" maxlength="1500" placeholder="Describe your enquiry"></textarea>
+
+<button class="btn btn-gold" type="submit">Send on WhatsApp →</button>
+<div class="small">This opens WhatsApp with your enquiry. Review and send the message there. Do not include passwords, OTPs or sensitive documents.</div>
+</form>
+</div>
+</div>
+</div>
 </section>
 
 </main>
 
-<!-- =====================================
-     FOOTER
-===================================== -->
-
 <footer>
-
-    <div class="container footer-inner">
-
-        <div>
-
-            <div class="footer-brand">
-                MORI & ASSOCIATES
-            </div>
-
-            <span>
-                Always With You
-            </span>
-
-        </div>
-
-        <div class="footer-links">
-
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#services">Services</a>
-            <a href="#contact">Contact</a>
-
-        </div>
-
-        <div>
-            © <span id="year"></span>
-            Mori & Associates. All Rights Reserved.
-        </div>
-
-    </div>
-
+<div class="container">
+<div class="footer-grid">
+<div>
+<h3>MORI & ASSOCIATES</h3>
+<p>Always With You</p>
+<p>Accounting, Taxation & Financial Consultancy<br>Rajkot, Gujarat</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<a href="#home">Home</a>
+<a href="#about">About Us</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</div>
+<div>
+<h3>Contact</h3>
+<a href="tel:+919824493611">Call Office</a>
+<a href="mailto:sagarmori64@gmail.com">Email Us</a>
+<a href="https://wa.me/919824493611" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+</div>
+<div class="copyright">
+© <span id="year"></span> Mori & Associates. All Rights Reserved.
+</div>
+</div>
 </footer>
 
-<!-- WHATSAPP FLOATING BUTTON -->
-
-<a
-    class="whatsapp"
-    href="https://wa.me/919824493611"
-    target="_blank"
-    rel="noopener"
-    aria-label="Chat on WhatsApp">
-
-    ◉
-
+<a class="float-wa" href="https://wa.me/919824493611?text=Hello%20Mori%20%26%20Associates%2C%20I%20need%20a%20consultation."
+target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+<svg viewBox="0 0 24 24" aria-hidden="true">
+<path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.4-.2-3 .8.8-2.9-.3-.4A8 8 0 1 1 12 20zm4.5-5.7c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.2.2-.3.2-.5.1-1.4-.7-2.3-1.3-3.2-2.9-.2-.3.2-.4.6-1 .1-.2.1-.3 0-.5L9.7 8.5c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.7.7-.9 1.5-.6 2.4.6 2.2 3 4.8 5.7 5.8 1.4.5 2.5.5 3.2-.2.4-.4.6-1 .6-1.5 0-.2-.1-.4-.3-.6z"/>
+</svg>
 </a>
 
-<!-- =====================================
-     COMPLETE JAVASCRIPT
-===================================== -->
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<dialog id="serviceDialog">
+<div class="dialog-head">
+<h3 id="dialogTitle"></h3>
+<button class="icon-btn" id="closeDialog" aria-label="Close">×</button>
+</div>
+<p id="dialogText" style="margin:16px 0;color:var(--muted)"></p>
+<button class="btn btn-gold" id="selectService">Enquire About This Service →</button>
+</dialog>
 
 <script>
+const services = [
+{
+name:"Accounting",
+icon:"▤",
+desc:"Organised bookkeeping and financial record support."
+},
+{
+name:"Income Tax Return",
+icon:"₹",
+desc:"ITR preparation and filing assistance for individuals and businesses."
+},
+{
+name:"GST Return",
+icon:"GST",
+desc:"GST return preparation and compliance support."
+},
+{
+name:"Insurance",
+icon:"♡",
+desc:"Insurance-related guidance and assistance."
+},
+{
+name:"Home Loan",
+icon:"⌂",
+desc:"Home loan documentation and application assistance."
+},
+{
+name:"Business Loan",
+icon:"▣",
+desc:"Business loan and mortgage documentation support."
+},
+{
+name:"TDS & TCS Returns",
+icon:"T",
+desc:"TDS and TCS return preparation assistance."
+},
+{
+name:"Financial Documentation",
+icon:"▧",
+desc:"Support with financial documents and application requirements."
+}
+];
 
-"use strict";
+const grid = document.getElementById("serviceGrid");
+const select = document.getElementById("serviceSelect");
+const dialog = document.getElementById("serviceDialog");
+let activeService = "";
 
-/* MOBILE NAVIGATION */
-
-const menuToggle = document.getElementById("menuToggle");
-
-const navMenu = document.getElementById("navMenu");
-
-menuToggle.addEventListener("click", function () {
-
-    const isOpen = navMenu.classList.toggle("open");
-
-    menuToggle.setAttribute(
-        "aria-expanded",
-        String(isOpen)
-    );
-
-    menuToggle.textContent = isOpen ? "✕" : "☰";
-
+services.forEach((s,i)=>{
+const card = document.createElement("article");
+card.className="service-card";
+card.innerHTML=`
+<div class="service-icon">${s.icon}</div>
+<h3>${s.name}</h3>
+<p>${s.desc}</p>
+<button class="service-link" type="button">View Service →</button>`;
+card.querySelector("button").addEventListener("click",()=>{
+activeService=s.name;
+document.getElementById("dialogTitle").textContent=s.name;
+document.getElementById("dialogText").textContent=s.desc;
+dialog.showModal();
+});
+grid.appendChild(card);
+const option=document.createElement("option");
+option.value=s.name;
+option.textContent=s.name;
+select.appendChild(option);
 });
 
-/* CLOSE MENU AFTER CLICKING LINK */
+document.getElementById("closeDialog").onclick=()=>dialog.close();
 
-navMenu.querySelectorAll("a").forEach(function(link) {
+document.getElementById("selectService").onclick=()=>{
+select.value=activeService;
+dialog.close();
+document.getElementById("contact").scrollIntoView({behavior:"smooth"});
+};
 
-    link.addEventListener("click", function() {
-
-        navMenu.classList.remove("open");
-
-        menuToggle.setAttribute(
-            "aria-expanded",
-            "false"
-        );
-
-        menuToggle.textContent = "☰";
-
-    });
-
+dialog.addEventListener("click",e=>{
+if(e.target===dialog) dialog.close();
 });
 
-/* ACTIVE NAVIGATION WHILE SCROLLING */
+document.getElementById("enquiryForm").addEventListener("submit",e=>{
+e.preventDefault();
+const name=document.getElementById("clientName").value.trim();
+const mobile=document.getElementById("mobile").value.trim();
+const service=select.value;
+const message=document.getElementById("message").value.trim();
 
-const sections = document.querySelectorAll(
-    "main section[id]"
-);
+const text=
+`Hello Mori & Associates,
 
-const navLinks = document.querySelectorAll(
-    ".nav-links a"
-);
+I would like to enquire about your services.
 
-window.addEventListener("scroll", function() {
+Name: ${name}
+Mobile: ${mobile}
+Service: ${service}
+Requirements: ${message || "Please contact me for details."}
 
-    let current = "home";
+Thank you.`;
 
-    sections.forEach(function(section) {
-
-        if (window.scrollY >= section.offsetTop - 150) {
-
-            current = section.id;
-
-        }
-
-    });
-
-    navLinks.forEach(function(link) {
-
-        link.classList.toggle(
-            "active",
-            link.getAttribute("href") === "#" + current
-        );
-
-    });
-
+const url="https://wa.me/919824493611?text="+encodeURIComponent(text);
+window.open(url,"_blank","noopener,noreferrer");
 });
 
-/* AUTOMATIC COPYRIGHT YEAR */
+const menuBtn=document.getElementById("menuBtn");
+const nav=document.getElementById("navigation");
 
-document.getElementById("year").textContent =
-    new Date().getFullYear();
+menuBtn.addEventListener("click",()=>{
+const open=nav.classList.toggle("open");
+menuBtn.setAttribute("aria-expanded",String(open));
+menuBtn.textContent=open?"×":"☰";
+});
 
-/* WHATSAPP ENQUIRY FORM */
+nav.querySelectorAll("a").forEach(a=>{
+a.addEventListener("click",()=>{
+nav.classList.remove("open");
+menuBtn.setAttribute("aria-expanded","false");
+menuBtn.textContent="☰";
+});
+});
 
-document.getElementById("contactForm").addEventListener(
-    "submit",
-    function(event) {
+const themeBtn=document.getElementById("themeBtn");
+try{
+if(localStorage.getItem("moriTheme")==="dark"){
+document.body.classList.add("dark");
+}
+}catch(e){}
 
-        event.preventDefault();
+function updateThemeIcon(){
+themeBtn.textContent=document.body.classList.contains("dark")?"☀":"☾";
+}
+updateThemeIcon();
 
-        const name = document.getElementById("name").value.trim();
+themeBtn.onclick=()=>{
+document.body.classList.toggle("dark");
+updateThemeIcon();
+try{
+localStorage.setItem("moriTheme",document.body.classList.contains("dark")?"dark":"light");
+}catch(e){}
+};
 
-        const phone = document.getElementById("phone").value.trim();
+document.getElementById("year").textContent=new Date().getFullYear();
 
-        const service = document.getElementById("service").value;
+const backTop=document.getElementById("backTop");
+window.addEventListener("scroll",()=>{
+backTop.style.display=window.scrollY>500?"block":"none";
+},{passive:true});
+backTop.onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
 
-        const message = document.getElementById("message").value.trim();
-
-        if (!name || !phone || !service) {
-
-            alert(
-                "Please enter your name, mobile number and select a service."
-            );
-
-            return;
-
-        }
-
-        const whatsappMessage =
-
-            "Hello Mori & Associates,\n\n" +
-
-            "Name: " + name + "\n" +
-
-            "Mobile: " + phone + "\n" +
-
-            "Service: " + service + "\n" +
-
-            "Message: " +
-            (message || "I would like to know more about your services.");
-
-        const whatsappURL =
-
-            "https://wa.me/919824493611?text=" +
-
-            encodeURIComponent(whatsappMessage);
-
-        window.open(
-            whatsappURL,
-            "_blank",
-            "noopener"
-        );
-
-    }
-
-);
-
+if("IntersectionObserver" in window){
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("animate");
+observer.unobserve(entry.target);
+}
+});
+},{threshold:0.08});
+document.querySelectorAll(".service-card,.step,.feature").forEach(el=>{
+el.classList.add("reveal");
+observer.observe(el);
+});
+}
 </script>
 
 </body>
