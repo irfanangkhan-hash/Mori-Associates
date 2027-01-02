@@ -116,11 +116,17 @@ background:linear-gradient(145deg,#ffffff19,#ffffff08);
 border:1px solid #ffffff30;border-radius:24px;padding:30px;
 backdrop-filter:blur(14px);box-shadow:0 20px 60px #0003
 }
-.panel-logo{
-width:75px;height:75px;border:1px solid var(--gold);
-border-radius:20px;display:grid;place-items:center;
-font: bold 32px Georgia,serif;color:var(--gold2);margin-bottom:20px
-}
+.panel-logo-img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    background: #ffffff;
+    padding: 5px;
+    border: 1px solid var(--gold);
+    border-radius: 20px;
+    display: block;
+    margin-bottom: 20px;
+}  
 .hero-panel h2{font-size:26px;margin-bottom:8px}
 .panel-item{
 display:flex;gap:13px;align-items:center;
@@ -280,6 +286,7 @@ nav{top:70px}
 *,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
 </style>
+<link rel="icon" type="image/png" href="Images/owner.png">  
 </head>
 
 <body>
@@ -336,7 +343,9 @@ nav{top:70px}
 </div>
 
 <div class="hero-panel">
-<div class="panel-logo">MA</div>
+<img src="Images/owner.png"
+     alt="Mori & Associates"
+     class="panel-logo-img">
 <h2>Mori & Associates</h2>
 <p style="font-size:15px">Your financial support partner</p>
 <div class="panel-item"><span class="tick">✓</span> Accounting & Taxation</div>
